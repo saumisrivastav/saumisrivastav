@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" role="img" aria-label="brand.grow() Saumitra Srivastav, Brand Marketing &amp; Growth Engineer">
+<defs>
+  <symbol id="a" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#17150F"/><circle cx="29" cy="24" r="13" fill="#FFC02E"/><path d="M12 44h34v5H12z" fill="#FFF"/></symbol>
+  <symbol id="b" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#FFF"/><path d="M9 9h40v26H9z" fill="#1F4FD8"/><path d="M9 41h28v4H9zM9 48h18v4H9z" fill="#17150F"/></symbol>
+  <symbol id="c" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#E5412D"/><path d="M22 17l19 12-19 12z" fill="#FFF"/></symbol>
+  <symbol id="d" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#1F4FD8"/><path d="M0 58A58 58 0 0 1 58 0V58z" fill="#FFF"/><circle cx="41" cy="41" r="8" fill="#E5412D"/></symbol>
+  <symbol id="e" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#FFF"/><rect x="21" y="16" width="16" height="33" rx="4" fill="#E5412D"/><path d="M25 8h8v9h-8z" fill="#17150F"/></symbol>
+  <symbol id="f" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#17150F"/><path d="M9 11h34v7H9zM9 22h24v7H9z" fill="#FFF"/><rect x="9" y="39" width="26" height="11" rx="5.5" fill="#E5412D"/></symbol>
+  <symbol id="g" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#1F4FD8"/><path d="M14 34a15 15 0 0 1 30 0" fill="none" stroke="#FFF" stroke-width="5"/><path d="M10 32h9v15h-9zM39 32h9v15h-9z" fill="#FFC02E"/></symbol>
+  <symbol id="h" viewBox="0 0 58 58"><path d="M0 0h58v58H0z" fill="#E5412D"/><path d="M0 0h29v58H0z" fill="#17150F"/><circle cx="29" cy="29" r="13" fill="#FFF"/></symbol>
+</defs>
+<rect width="1100" height="280" fill="#FFC02E"/>
+  <use href="#b" x="806" y="242" width="38" height="38"/>
+  <use href="#c" x="850" y="242" width="38" height="38"/>
+  <use href="#f" x="850" y="198" width="38" height="38"/>
+  <use href="#a" x="894" y="242" width="38" height="38"/>
+  <use href="#e" x="894" y="198" width="38" height="38"/>
+  <use href="#d" x="894" y="154" width="38" height="38"/>
+  <use href="#g" x="938" y="242" width="38" height="38"/>
+  <use href="#b" x="938" y="198" width="38" height="38"/>
+  <use href="#h" x="938" y="154" width="38" height="38"/>
+  <use href="#c" x="938" y="110" width="38" height="38"/>
+  <use href="#d" x="982" y="242" width="38" height="38"/>
+  <use href="#f" x="982" y="198" width="38" height="38"/>
+  <use href="#e" x="982" y="154" width="38" height="38"/>
+  <use href="#g" x="982" y="110" width="38" height="38"/>
+  <use href="#a" x="982" y="66" width="38" height="38"/>
+  <use href="#h" x="1026" y="242" width="38" height="38"/>
+  <use href="#a" x="1026" y="198" width="38" height="38"/>
+  <use href="#c" x="1026" y="154" width="38" height="38"/>
+  <use href="#b" x="1026" y="110" width="38" height="38"/>
+  <use href="#d" x="1026" y="66" width="38" height="38"/>
+  <use href="#f" x="1026" y="22" width="38" height="38"/>
+<g fill="#17150F">
+  <text x="44" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="800" font-size="84" letter-spacing="-4">brand.grow()</text>
+  <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="48" y="182" font-weight="700" font-size="32">Saumitra Srivastav</text>
+    <text x="48" y="222" font-weight="500" font-size="24">Brand Marketing &amp; Growth Engineer</text>
+  </g>
+</g>
+</svg>

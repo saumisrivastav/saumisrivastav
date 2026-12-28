@@ -1,6 +1,8 @@
 <img src="banner.svg" alt="brand.grow() banner: Saumitra Srivastav, Brand Marketing and Growth Engineer" width="100%">
 
-I market brands, and I build the tools that help them grow. I've spent 5+ years in brand, social and performance marketing. Since 2025 I've also been building AI creative pipelines, Shopify tools and marketing automation.
+I market brands, and I build the tools that help them grow. I've spent 5+ years in brand, social and performance marketing.
+
+I'm also a founding partner (non-executive) at [Softpiper Solutions LLP](https://softpipersolutions.com), an AI software studio. The LLP was formed in November 2023, and since 2025 I've been building AI creative pipelines, Shopify tools and marketing automation there.
 
 ## What I've built
 
@@ -12,7 +14,7 @@ I market brands, and I build the tools that help them grow. I've spent 5+ years 
 | [image-seo-toolkit](https://github.com/saumisrivastav/image-seo-toolkit) | Cut-outs, social sizes, alt text and search copy for online stores. Refuses any number that isn't in the product data. | Python, Gemini, OpenAI, Claude |
 | [brand-ops-toolkit](https://github.com/saumisrivastav/brand-ops-toolkit) | Flags unproven claims and off-brand words, drafts campaign briefs, and reports ad returns from real store orders. | Python, GitHub Actions |
 
-I've also built private client work: an AI website assistant, a product-photo-to-video ad studio, a quoting platform for a fire-safety contractor, and several Next.js sites.
+Some of my Softpiper work is in private repositories: an AI website assistant, a product-photo-to-video ad studio, a quoting platform for a fire-safety contractor, and several Next.js sites.
 
 ## How I work
 
@@ -31,7 +33,7 @@ I've also built private client work: an AI website assistant, a product-photo-to
 
 ## About the commit history
 
-Most of my earlier work was done under [@softpipersolutions](https://github.com/softpipersolutions), so that account appears as the author of the first commits in these repositories.
+Most of my earlier work was done under [@softpipersolutions](https://github.com/softpipersolutions), the Softpiper Solutions LLP account. It appears as the author of the first commits in these repositories.
 
 ## Say hello
 

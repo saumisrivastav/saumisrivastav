@@ -2,7 +2,7 @@
 
 I market brands, and I build the tools that help them grow. I've spent 5+ years in brand, social and performance marketing.
 
-I'm also a founding partner (non-executive) at [Softpiper Solutions LLP](https://softpipersolutions.com), an AI software studio. The LLP was formed in November 2023, and since 2025 I've been building AI creative pipelines, Shopify tools and marketing automation there.
+I'm also a founding partner (non-executive) at [Softpiper Solutions LLP](https://softpipersolutions.com), an AI software studio. The LLP was formed in November 2023. I build AI creative pipelines, Shopify tools and marketing automation there.
 
 ## What I've built
 
